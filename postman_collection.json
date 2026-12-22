@@ -6,21 +6,35 @@
   "item": [
     {
       "name": "List All Expenses",
-      "request": { "method": "GET", "url": "{{baseUrl}}/api/expenses" }
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/expenses"
+      }
     },
     {
       "name": "Filter Expenses by Category",
-      "request": { "method": "GET", "url": "{{baseUrl}}/api/expenses?category=Food" }
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/expenses?category=Food"
+      }
     },
     {
       "name": "Get Expense by ID",
-      "request": { "method": "GET", "url": "{{baseUrl}}/api/expenses/1" }
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/expenses/1"
+      }
     },
     {
       "name": "Create Expense",
       "request": {
         "method": "POST",
-        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
         "body": {
           "mode": "raw",
           "raw": "{\n  \"title\": \"Fuel\",\n  \"amount\": 10000,\n  \"category\": \"Transport\",\n  \"date\": \"2026-12-22\"\n}"
@@ -32,7 +46,12 @@
       "name": "Update Expense",
       "request": {
         "method": "PUT",
-        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
         "body": {
           "mode": "raw",
           "raw": "{\n  \"amount\": 12000\n}"
@@ -42,8 +61,16 @@
     },
     {
       "name": "Delete Expense",
-      "request": { "method": "DELETE", "url": "{{baseUrl}}/api/expenses/1" }
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/expenses/1"
+      }
     }
   ],
   "variable": [
-      "key": "baseUrl", "value": "https://expense-tracker-api-production-228d25fa.up.railway.app"
+    {
+      "key": "baseUrl",
+      "value": "https://expense-tracker-api-production-228d25fa.up.railway.app"
+    }
+  ]
+}
