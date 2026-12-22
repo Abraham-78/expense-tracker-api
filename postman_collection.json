@@ -46,6 +46,4 @@
     }
   ],
   "variable": [
-    { "key": "baseUrl", "value": "https://expense-tracker-api.onrender.com" }
-  ]
-}
+      "key": "baseUrl", "value": "https://expense-tracker-api-production-228d25fa.up.railway.app"
