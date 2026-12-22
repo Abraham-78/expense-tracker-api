@@ -3,7 +3,7 @@
 RESTful API built with **Node.js** and **Express.js** to add, list, filter, update, and delete expenses.
 
 ## Base URL
-- Live (Render): `https://expense-tracker-api.onrender.com`
+- Live (Railway): `https://expense-tracker-api-production-228d25fa.up.railway.app`
 - Local: `http://localhost:3000`
 - Postman Collection: `postman_collection.json`
 
